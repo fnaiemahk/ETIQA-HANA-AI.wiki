@@ -1,23 +1,14 @@
 Welcome to the ETIQA-HANA-AI wiki!
 
-Etiqa Dashboard Demo
-[Etiqa Dashboard Demo](https://docs.google.com/spreadsheets/d/1SKCLlPf8Om1oNCdCOxGie8T3oL2wlbn5Ou1dCuENxOQ/edit#gid=602878791)							
-https://docs.google.com/spreadsheets/d/1SKCLlPf8Om1oNCdCOxGie8T3oL2wlbn5Ou1dCuENxOQ/edit#gid=602878791							
-							
-Etiqa-Test case							
-https://docs.google.com/spreadsheets/d/1LfSBAGu7LEGAd1VuWOQu45F9HKGBkwKDbglW6asq0fk/edit#gid=1709375692							
-							
-Etiqa-PreUat Defect Tracker							
-https://docs.google.com/spreadsheets/d/1VuX7h-0QVbT8fiValZVZZ0ZPbaYoH9M5mD3rTpwh41s/edit#gid=0							
-							
-PreUat Demo Tracker							
-https://docs.google.com/spreadsheets/d/1Voy5ZRbKA8TzfoM9C6l1Utap3kQ-GrNS/edit#gid=1321717851							
-							
-Tester's Log							
-https://docs.google.com/spreadsheets/d/1w5LPUMNMzQhih86rUufpFqvvvj0fl-lyJFAYz2JJR7M/edit#gid=1498845034							
-							
-Etiqa Retro UAT 3							
-https://docs.google.com/document/d/1XzAjwiScMG2yZSTbK2pSGZrgHfEOJYRI/edit#							
+Important Links
+
+1. [Etiqa Dashboard Demo](https://docs.google.com/spreadsheets/d/1SKCLlPf8Om1oNCdCOxGie8T3oL2wlbn5Ou1dCuENxOQ/edit#gid=602878791)								
+1. [Etiqa-Test Case](https://docs.google.com/spreadsheets/d/1LfSBAGu7LEGAd1VuWOQu45F9HKGBkwKDbglW6asq0fk/edit#gid=1709375692)					
+1. [Etiqa-PreUat Defect Tracker](https://docs.google.com/spreadsheets/d/1VuX7h-0QVbT8fiValZVZZ0ZPbaYoH9M5mD3rTpwh41s/edit#gid=0)							
+1. [PreUat Demo Tracker](https://docs.google.com/spreadsheets/d/1Voy5ZRbKA8TzfoM9C6l1Utap3kQ-GrNS/edit#gid=1321717851)														
+1. [Tester's Log](https://docs.google.com/spreadsheets/d/1w5LPUMNMzQhih86rUufpFqvvvj0fl-lyJFAYz2JJR7M/edit#gid=1498845034	)						
+1. [Etiqa Retro UAT 3](https://docs.google.com/document/d/1XzAjwiScMG2yZSTbK2pSGZrgHfEOJYRI/edit#)							
+						
 							
 RICHA TASK Planning							
 https://docs.google.com/spreadsheets/d/1mrMGPsJRFdmWHM5yVEzpu_b0gWXKt0Rc/edit#gid=498787086							
