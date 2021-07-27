@@ -53,4 +53,7 @@ Test Data VM
 https://docs.google.com/spreadsheets/d/1vFlh9s1jMFF9bZl5_WtVtuTmR0_cv-QPp14SX41MdzQ/edit#gid=745830188							
 							
 Etiqa Lambda Code Inventory							
-https://docs.google.com/spreadsheets/d/12OxIbD81-Atp5yEcBdpk8j5Kyei0nsxdA01qdTvV0i0/edit?usp=sharing							
+https://docs.google.com/spreadsheets/d/12OxIbD81-Atp5yEcBdpk8j5Kyei0nsxdA01qdTvV0i0/edit?usp=sharing	
+
+KT AWS Query Log Response
+https://docs.google.com/spreadsheets/d/1zm8taZc2zlIMYelRm0ftlDIuNPzTh5TGFSvFQGdWdpA/edit#gid=0						
