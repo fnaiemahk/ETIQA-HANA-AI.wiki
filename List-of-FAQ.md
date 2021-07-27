@@ -1,4 +1,8 @@
-List of FAQ					
+List of FAQ
+
+1. List of FAQ	
+1. > 	Hana’s name
+1. 1. 	Call duration			SurveyFAQ intent		
 					
 1	Hana’s name				
 2	Hana’s origin/company				
@@ -17,4 +21,4 @@ List of FAQ
 15	Is softcopy available? (for future EFTB)				
 16	Is hardcopy available? (for ELIB)				
 17	Where did they send the softcopy?				
-18	Who is the salesperson?				
+18	Who is the salesperson?					
