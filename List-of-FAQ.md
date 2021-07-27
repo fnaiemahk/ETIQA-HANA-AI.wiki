@@ -1,8 +1,9 @@
 List of FAQ
 
-1. List of FAQ	
-1. > 	Hana’s name
-1. 1. 	Call duration			SurveyFAQ intent		
+1. Hana’s name	
+1. Hana’s origin/company
+1. Call duration			SurveyFAQ intent
+1. How Hana got their phone number			
 					
 1	Hana’s name				
 2	Hana’s origin/company				
